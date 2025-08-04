@@ -1,0 +1,72 @@
+/* General Reveal Element Animation */
+.reveal-element {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal-element.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Specific Fade-in / Slide-up Animations for Hero Content */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.hero-slide.active .fade-in-up.animate {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.hero-slide.active .fade-in-up.delay-1.animate {
+    transition-delay: 0.2s;
+}
+
+.hero-slide.active .fade-in-up.delay-2.animate {
+    transition-delay: 0.4s;
+}
+
+/* Add more complex animations here if needed */
+/* Example: Light glow effect on hover for certain elements */
+.glowing-hover-effect:hover {
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.6), 0 0 40px rgba(255, 215, 0, 0.3);
+    /* Add transition */
+    transition: box-shadow 0.3s ease;
+}
+
+/* Add an active glow to certain active elements if needed */
+.active-glow {
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+}
+
+/* For the shimmer/sparkle effect (Advanced, usually done with SVG filters or Canvas) */
+/* This is a simple CSS approximation, more complex effects might need JS/SVG */
+.shimmer-effect {
+    position: relative;
+    overflow: hidden;
+}
+
+.shimmer-effect::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transform: skewX(-20deg);
+    animation: shimmer 2s infinite linear;
+}
+
+@keyframes shimmer {
+    0% {
+        left: -100%;
+    }
+    100% {
+        left: 150%;
+    }
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blend for Medical and Marketing Services - أعمالنا</title>
+    <link rel="icon" href="images/favicon.png" type="image/png">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body class="portfolio-page"> <div id="preloader">
+        <img src="images/photo.1.jpg" alt="Blend Logo">
+        <div class="spinner"></div>
+    </div>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Blend Logo">
+            </a>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="portfolio.html">أعمالنا</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="blog.html">المدونة</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-primary">تسجيل الدخول</a>
+                    <a href="register.html" class="btn btn-secondary">إنشاء حساب</a>
+                </div>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero portfolio-hero">
+            <div class="container">
+                <h1 class="fade-in-up">شاهد إبداعاتنا</h1>
+                <p class="fade-in-up delay-1">مشاريع ناجحة في مجالات الطب والتسويق والتقنية.</p>
+            </div>
+        </section>
+
+        <section class="portfolio-filter-section section-padding reveal-element">
+            <div class="container">
+                <h2 class="section-title text-center">استكشف مشاريعنا</h2>
+                <ul class="filter-tabs">
+                    <li class="filter-tab active" data-filter="all">الكل</li>
+                    <li class="filter-tab" data-filter="medical-marketing">تسويق طبي</li>
+                    <li class="filter-tab" data-filter="digital-marketing">تسويق رقمي</li>
+                    <li class="filter-tab" data-filter="web-app">تطوير ويب وتطبيقات</li>
+                    <li class="filter-tab" data-filter="media-production">إنتاج إعلامي</li>
+                    <li class="filter-tab" data-filter="branding">هوية بصرية</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="portfolio-grid-section bg-dark-gradient pb-section">
+            <div class="container">
+                <div class="portfolio-grid">
+
+                    <div class="portfolio-item reveal-element" data-category="medical-marketing">
+                        <a href="images/portfolio/med_marketing1_large.jpg" data-lightbox="portfolio" data-title="حملة تسويقية لعيادة X">
+                            <img src="images/portfolio/med_marketing1_thumb.jpg" alt="حملة تسويقية لعيادة X">
+                            <div class="portfolio-overlay">
+                                <h3>حملة تسويقية لعيادة X</h3>
+                                <p>بناء العلامة التجارية وزيادة الحجوزات لعيادة أسنان.</p>
+                                <span class="category-tag">تسويق طبي</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-item reveal-element" data-category="web-app">
+                        <a href="images/portfolio/web_dev1_large.jpg" data-lightbox="portfolio" data-title="تطوير موقع مستشفى Y">
+                            <img src="images/portfolio/web_dev1_thumb.jpg" alt="تطوير موقع مستشفى Y">
+                            <div class="portfolio-overlay">
+                                <h3>تطوير موقع مستشفى Y</h3>
+                                <p>تصميم وتطوير موقع إلكتروني متكامل لمستشفى.</p>
+                                <span class="category-tag">تطوير ويب وتطبيقات</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-item reveal-element" data-category="digital-marketing">
+                        <a href="images/portfolio/digital_marketing1_large.jpg" data-lightbox="portfolio" data-title="حملة رقمية لمنتج دوائي">
+                            <img src="images/portfolio/digital_marketing1_thumb.jpg" alt="حملة رقمية لمنتج دوائي">
+                            <div class="portfolio-overlay">
+                                <h3>حملة رقمية لمنتج دوائي</h3>
+                                <p>إطلاق منتج دوائي جديد عبر قنوات التسويق الرقمي.</p>
+                                <span class="category-tag">تسويق رقمي</span>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="portfolio-item reveal-element" data-category="media-production">
+                        <a href="images/portfolio/media_prod1_large.jpg" data-lightbox="portfolio" data-title="سلسلة فيديوهات تثقيفية">
+                            <img src="images/portfolio/media_prod1_thumb.jpg" alt="سلسلة فيديوهات تثقيفية">
+                            <div class="portfolio-overlay">
+                                <h3>سلسلة فيديوهات تثقيفية</h3>
+                                <p>إنتاج محتوى فيديو تعليمي لمركز طبي.</p>
+                                <span class="category-tag">إنتاج إعلامي</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-item reveal-element" data-category="branding">
+                        <a href="images/portfolio/branding1_large.jpg" data-lightbox="portfolio" data-title="هوية بصرية لشركة أدوية">
+                            <img src="images/portfolio/branding1_thumb.jpg" alt="هوية بصرية لشركة أدوية">
+                            <div class="portfolio-overlay">
+                                <h3>هوية بصرية لشركة أدوية</h3>
+                                <p>تصميم شعار ودليل علامة تجارية متكامل.</p>
+                                <span class="category-tag">هوية بصرية</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-item reveal-element" data-category="medical-marketing">
+                        <a href="images/portfolio/med_marketing2_large.jpg" data-lightbox="portfolio" data-title="التسويق الشخصي لدكتور">
+                            <img src="images/portfolio/med_marketing2_thumb.jpg" alt="التسويق الشخصي لدكتور">
+                            <div class="portfolio-overlay">
+                                <h3>التسويق الشخصي لدكتور</h3>
+                                <p>بناء حضور رقمي قوي لطبيب متخصص.</p>
+                                <span class="category-tag">تسويق طبي</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-item reveal-element" data-category="digital-marketing">
+                        <a href="images/portfolio/digital_marketing2_large.jpg" data-lightbox="portfolio" data-title="حملة تواصل اجتماعي">
+                            <img src="images/portfolio/digital_marketing2_thumb.jpg" alt="حملة تواصل اجتماعي">
+                            <div class="portfolio-overlay">
+                                <h3>حملة تواصل اجتماعي</h3>
+                                <p>إدارة وتصميم حملة ناجحة على فيسبوك وإنستجرام.</p>
+                                <span class="category-tag">تسويق رقمي</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="portfolio-item reveal-element" data-category="web-app">
+                        <a href="images/portfolio/web_dev2_large.jpg" data-lightbox="portfolio" data-title="تطبيق بوابة المرضى">
+                            <img src="images/portfolio/web_dev2_thumb.jpg" alt="تطبيق بوابة المرضى">
+                            <div class="portfolio-overlay">
+                                <h3>تطبيق بوابة المرضى</h3>
+                                <p>تطوير تطبيق جوال لتسهيل حجز المواعيد والاستشارات.</p>
+                                <span class="category-tag">تطوير ويب وتطبيقات</span>
+                            </div>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section section-padding bg-primary-gradient text-center reveal-element">
+            <div class="container">
+                <h2>جاهز لعرض مشروعك القادم هنا؟</h2>
+                <p>دعنا نساعدك في تحقيق رؤيتك.</p>
+                <a href="contact.html" class="btn btn-secondary">تحدث مع خبير</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col logo-col">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.jpg" alt="Blend Logo">
+                    </a>
+                    <p>Blend for Medical and Marketing Services تقدم حلولاً شاملة لاحتياجاتك الطبية والتسويقية والتقنية.</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/16mGBvJ3bA/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/blendagency1?igsh=MXh5bnJtZHhpYWp1OA==" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/106292739/admin/dashboard/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col quick-links">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="portfolio.html">أعمالنا</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="blog.html">المدونة</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                        <li><a href="#">سياسة الخصوصية</a></li>
+                        <li><a href="#">شروط الاستخدام</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col contact-info">
+                    <h3>معلومات الاتصال</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> العروبة، برج الصيادلة - الدور السابع أعلى مستشفى النعماني</p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+201040777255">01040777255</a> - <a href="tel:+201040777244">01040777244</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:blendagency1@gmail.com">blendagency1@gmail.com</a></p>
+                    <div class="qr-code">
+                        <img src="images/qr-code.png" alt="Scan Me QR Code">
+                        <span>Scan Me</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 Blend for Medical and Marketing Services. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" class="scroll-to-top-btn" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
